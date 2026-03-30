@@ -1,0 +1,11 @@
+## Enoncé: 
+Si R est ouvert
+R^N l'est aussi?
+
+
+## Demonstration:
+Tout point de R^N possède un voisinage inclus dans R^N, donc R^N est ouvert.
+
+## Interprétation (data science):
+L’espace R^N représente l’ensemble des données possibles.
+Le fait qu’il soit ouvert signifie que l’on peut perturber légèrement les données sans sortir de l’espace, ce qui est important pour l’analyse et la modélisation.
